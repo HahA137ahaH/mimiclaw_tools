@@ -1,0 +1,2 @@
+source F:/esp32/mimiclaw/build/gdbinit/symbols
+source F:/esp32/mimiclaw/build/gdbinit/connect
